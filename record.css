@@ -1,0 +1,10 @@
+#recBtn { color: #fff; border-color: var(--stop); }
+#recBtn.recording { background: var(--stop); box-shadow: 0 0 14px rgba(255, 45, 45, .8); }
+.rec-card audio { width: 100%; margin: 4px 0 8px; }
+.rec-card h3 { color: var(--inst); font-size: .85rem; margin: 14px 0 6px; border-top: 1px solid #333; padding-top: 10px; }
+.rec-card input:not([type=checkbox]), .rec-card select { background: #0b0c11; color: #fff; border: 1px solid #444; border-radius: 6px; padding: 7px 9px; font-size: .85rem; }
+.rec-card input:not([type=checkbox]) { width: 100%; margin-bottom: 6px; user-select: text; }
+.rec-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.rec-card a { color: var(--inst); text-decoration: none; }
+.rec-card a.tab-btn, .rec-card .tab-btn { color: #fff; }
+.rec-status { color: #ffd23a; min-height: 1.5em; margin-top: 10px; overflow-wrap: anywhere; }

@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "trueHapticX Masha Soundboard",
+  "version": "1.0.0",
+  "description": "A neon 3D virtual keyboard with instant, lag-free sound effects, instrument mode, background music and a typing-speed test. Click the toolbar button to open it.",
+  "icons": { "48": "icons/icon-48.png", "96": "icons/icon-96.png" },
+  "action": { "default_title": "Open trueHapticX soundboard", "default_icon": { "48": "icons/icon-48.png", "96": "icons/icon-96.png" } },
+  "background": { "scripts": ["background.js"] },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "truehapticx-masha@karanjbhatia.workers.dev",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["none"] }
+    },
+    "gecko_android": { "strict_min_version": "142.0" }
+  }
+}

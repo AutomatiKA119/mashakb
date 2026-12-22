@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>trueHapticX // 3D Fluorescent Soundboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="record.css" data-web-only />
+</head>
+<body>
+  <div class="cyber-grid"></div>
+  <div id="bg" aria-hidden="true"></div>
+
+  <header class="hud-bar">
+    <div class="hud-title">
+      <span class="neon-tag">trueHapticX</span>
+      <h1>3D FLUORESCENT QWERTY</h1>
+    </div>
+
+    <div class="hud-controls">
+      <div class="switch-wrap">
+        <span class="mode-text active" id="lblMasha">MASHA</span>
+        <label class="neon-switch"><input type="checkbox" id="modeToggle" /><span class="neon-slider"></span></label>
+        <span class="mode-text" id="lblInst">INSTRUMENTS</span>
+      </div>
+      <div class="lang-tabs">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="hi">HI</button>
+      </div>
+      <div class="vol" title="Volume - drag the knob, scroll on it, double-click to reset">
+        <div id="volKnob" class="knob" role="slider" aria-label="Volume" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><i></i></div>
+        <span class="vol-text">VOL <b id="volVal">80</b></span>
+      </div>
+      <button id="musicBtn" class="tab-btn active">MUSIC: ON</button>
+      <button id="gifAdd" class="tab-btn">ADD GIFS</button><input id="gifFile" type="file" accept="image/gif" multiple hidden>
+      <button id="styleBtn" class="tab-btn active">STYLE: WIREFRAME</button>
+    </div>
+
+    <div class="perm-stack">
+      <button id="permBtn" class="perm-btn">MAKE IT PERMANENT NOW</button>
+      <button id="stopBtn" class="perm-btn stop-btn">STOP IT NOW</button>
+    </div>
+
+    <div class="hud-info">
+      <div class="hud-status" id="hudStatus">LOADING WAV BUFFERS...</div>
+      <div class="hud-status gif-status" id="gifStatus">GIFS: looking...</div>
+    </div>
+  </header>
+
+  <main class="perspective-stage">
+    <div class="keyboard-3d" id="keyboard"></div>
+  </main>
+
+  <footer class="wpm-bar">
+    <div class="wpm-stat"><b id="wpmNow">0</b><small>WPM</small></div>
+    <div class="wpm-stat"><b id="accNow">100</b><small>ACC %</small></div>
+    <div class="wpm-stat"><b id="timeLeft">30</b><small>SEC</small></div>
+    <div class="wpm-stat"><b id="wpmBest">0</b><small>BEST</small></div>
+    <div class="wpm-main"><div id="wpmText" class="wpm-text"></div><div id="wpmMsg" class="wpm-msg"></div></div>
+    <button id="wpmRestart" class="tab-btn">NEW TEST</button>
+  </footer>
+
+  <div id="stopModal" class="modal" hidden>
+    <div class="modal-card stop-card">
+      <h2 id="stopTitle">STOP</h2>
+      <p id="stopMsg"></p>
+      <p class="small">If sounds still play outside the browser, paste this in a terminal:<br><code>pkill -f truehapticx/trigger.py; rm -f ~/.config/autostart/truehapticx.desktop</code></p>
+      <p class="small">To turn it on again: <code>python3 ~/.local/share/truehapticx/trigger.py &amp;</code> (or press MAKE IT PERMANENT NOW again for startup too).</p>
+      <div class="actions"><button id="stopClose" class="tab-btn">CLOSE</button></div>
+    </div>
+  </div>
+
+  <div id="permModal" class="modal" hidden>
+    <div class="modal-card">
+      <h2>MAKE IT PERMANENT</h2>
+      <p>Browsers cannot hear your keyboard outside this page. So this downloads a tiny helper that runs on your computer, plays these sounds in every app, and starts by itself when you log in.</p>
+      <div class="os-tabs"><button class="os-tab tab-btn" data-os="linux">LINUX</button><button class="os-tab tab-btn" data-os="windows">WINDOWS</button><button class="os-tab tab-btn" data-os="mac">MAC</button><button class="os-tab tab-btn" data-os="phone">PHONE</button></div>
+      <p class="os-line" id="permOs"></p>
+      <div id="permSteps"></div>
+      <p class="small">The helper only plays sounds. It never records or sends what you type (the RECORD button on this page is separate: it captures sounds and notes only while it is on), and the installer is plain text you can read first.</p>
+      <div class="actions"><button id="permGo" class="perm-btn">DOWNLOAD INSTALLER</button><button id="permClose" class="tab-btn">CLOSE</button></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="record-config.js" data-web-only></script>
+  <script src="record.js" data-web-only></script>
+</body>
+</html>

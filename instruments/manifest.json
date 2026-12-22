@@ -1,0 +1,994 @@
+{
+ "instruments": [
+  {
+   "id": "bell_72",
+   "file": "instruments/sounds/bell_72.wav",
+   "family": "bell",
+   "f0": 479.3,
+   "cent": 1132.2,
+   "dur": 0.7
+  },
+  {
+   "id": "bell_76",
+   "file": "instruments/sounds/bell_76.wav",
+   "family": "bell",
+   "f0": 612.5,
+   "cent": 1420.4,
+   "dur": 0.7
+  },
+  {
+   "id": "bell_79",
+   "file": "instruments/sounds/bell_79.wav",
+   "family": "bell",
+   "f0": 735.0,
+   "cent": 1685.4,
+   "dur": 0.7
+  },
+  {
+   "id": "bell_84",
+   "file": "instruments/sounds/bell_84.wav",
+   "family": "bell",
+   "f0": 958.7,
+   "cent": 2240.7,
+   "dur": 0.7
+  },
+  {
+   "id": "bell_88",
+   "file": "instruments/sounds/bell_88.wav",
+   "family": "bell",
+   "f0": 1225.0,
+   "cent": 2771.4,
+   "dur": 0.7
+  },
+  {
+   "id": "bell_91",
+   "file": "instruments/sounds/bell_91.wav",
+   "family": "bell",
+   "f0": 196.9,
+   "cent": 3145.6,
+   "dur": 0.7
+  },
+  {
+   "id": "bell_93",
+   "file": "instruments/sounds/bell_93.wav",
+   "family": "bell",
+   "f0": 220.5,
+   "cent": 3437.0,
+   "dur": 0.7
+  },
+  {
+   "id": "bell_96",
+   "file": "instruments/sounds/bell_96.wav",
+   "family": "bell",
+   "f0": 262.5,
+   "cent": 3888.6,
+   "dur": 0.7
+  },
+  {
+   "id": "boing_48",
+   "file": "instruments/sounds/boing_48.wav",
+   "family": "boing",
+   "f0": 1575.0,
+   "cent": 134.6,
+   "dur": 0.6
+  },
+  {
+   "id": "boing_52",
+   "file": "instruments/sounds/boing_52.wav",
+   "family": "boing",
+   "f0": 1575.0,
+   "cent": 168.0,
+   "dur": 0.6
+  },
+  {
+   "id": "boing_55",
+   "file": "instruments/sounds/boing_55.wav",
+   "family": "boing",
+   "f0": 1575.0,
+   "cent": 198.7,
+   "dur": 0.6
+  },
+  {
+   "id": "boing_60",
+   "file": "instruments/sounds/boing_60.wav",
+   "family": "boing",
+   "f0": 367.5,
+   "cent": 263.7,
+   "dur": 0.6
+  },
+  {
+   "id": "boing_64",
+   "file": "instruments/sounds/boing_64.wav",
+   "family": "boing",
+   "f0": 416.0,
+   "cent": 331.2,
+   "dur": 0.6
+  },
+  {
+   "id": "boing_67",
+   "file": "instruments/sounds/boing_67.wav",
+   "family": "boing",
+   "f0": 432.4,
+   "cent": 393.3,
+   "dur": 0.6
+  },
+  {
+   "id": "bongo_48",
+   "file": "instruments/sounds/bongo_48.wav",
+   "family": "bongo",
+   "f0": 1575.0,
+   "cent": 335.7,
+   "dur": 0.35
+  },
+  {
+   "id": "bongo_50",
+   "file": "instruments/sounds/bongo_50.wav",
+   "family": "bongo",
+   "f0": 158.6,
+   "cent": 341.9,
+   "dur": 0.35
+  },
+  {
+   "id": "bongo_53",
+   "file": "instruments/sounds/bongo_53.wav",
+   "family": "bongo",
+   "f0": 190.1,
+   "cent": 374.3,
+   "dur": 0.35
+  },
+  {
+   "id": "bongo_55",
+   "file": "instruments/sounds/bongo_55.wav",
+   "family": "bongo",
+   "f0": 212.0,
+   "cent": 387.5,
+   "dur": 0.35
+  },
+  {
+   "id": "bongo_57",
+   "file": "instruments/sounds/bongo_57.wav",
+   "family": "bongo",
+   "f0": 237.1,
+   "cent": 402.6,
+   "dur": 0.35
+  },
+  {
+   "id": "bongo_60",
+   "file": "instruments/sounds/bongo_60.wav",
+   "family": "bongo",
+   "f0": 282.7,
+   "cent": 447.9,
+   "dur": 0.35
+  },
+  {
+   "id": "cowbell_55",
+   "file": "instruments/sounds/cowbell_55.wav",
+   "family": "cowbell",
+   "f0": 98.0,
+   "cent": 3047.8,
+   "dur": 0.4
+  },
+  {
+   "id": "cowbell_57",
+   "file": "instruments/sounds/cowbell_57.wav",
+   "family": "cowbell",
+   "f0": 110.2,
+   "cent": 3503.4,
+   "dur": 0.4
+  },
+  {
+   "id": "cowbell_60",
+   "file": "instruments/sounds/cowbell_60.wav",
+   "family": "cowbell",
+   "f0": 131.2,
+   "cent": 3625.3,
+   "dur": 0.4
+  },
+  {
+   "id": "cowbell_62",
+   "file": "instruments/sounds/cowbell_62.wav",
+   "family": "cowbell",
+   "f0": 147.0,
+   "cent": 3711.9,
+   "dur": 0.4
+  },
+  {
+   "id": "cowbell_65",
+   "file": "instruments/sounds/cowbell_65.wav",
+   "family": "cowbell",
+   "f0": 175.0,
+   "cent": 3860.1,
+   "dur": 0.4
+  },
+  {
+   "id": "cowbell_67",
+   "file": "instruments/sounds/cowbell_67.wav",
+   "family": "cowbell",
+   "f0": 196.9,
+   "cent": 3690.4,
+   "dur": 0.4
+  },
+  {
+   "id": "horn_48",
+   "file": "instruments/sounds/horn_48.wav",
+   "family": "horn",
+   "f0": 131.2,
+   "cent": 392.2,
+   "dur": 0.5
+  },
+  {
+   "id": "horn_52",
+   "file": "instruments/sounds/horn_52.wav",
+   "family": "horn",
+   "f0": 164.6,
+   "cent": 496.4,
+   "dur": 0.5
+  },
+  {
+   "id": "horn_55",
+   "file": "instruments/sounds/horn_55.wav",
+   "family": "horn",
+   "f0": 196.9,
+   "cent": 596.9,
+   "dur": 0.5
+  },
+  {
+   "id": "horn_58",
+   "file": "instruments/sounds/horn_58.wav",
+   "family": "horn",
+   "f0": 232.1,
+   "cent": 709.3,
+   "dur": 0.5
+  },
+  {
+   "id": "horn_60",
+   "file": "instruments/sounds/horn_60.wav",
+   "family": "horn",
+   "f0": 262.5,
+   "cent": 802.6,
+   "dur": 0.5
+  },
+  {
+   "id": "horn_64",
+   "file": "instruments/sounds/horn_64.wav",
+   "family": "horn",
+   "f0": 329.1,
+   "cent": 1021.1,
+   "dur": 0.5
+  },
+  {
+   "id": "horn_67",
+   "file": "instruments/sounds/horn_67.wav",
+   "family": "horn",
+   "f0": 393.8,
+   "cent": 1225.1,
+   "dur": 0.5
+  },
+  {
+   "id": "horn_72",
+   "file": "instruments/sounds/horn_72.wav",
+   "family": "horn",
+   "f0": 525.0,
+   "cent": 1650.8,
+   "dur": 0.5
+  },
+  {
+   "id": "kazoo_55",
+   "file": "instruments/sounds/kazoo_55.wav",
+   "family": "kazoo",
+   "f0": 196.9,
+   "cent": 3191.6,
+   "dur": 0.45
+  },
+  {
+   "id": "kazoo_58",
+   "file": "instruments/sounds/kazoo_58.wav",
+   "family": "kazoo",
+   "f0": 234.6,
+   "cent": 3307.1,
+   "dur": 0.45
+  },
+  {
+   "id": "kazoo_60",
+   "file": "instruments/sounds/kazoo_60.wav",
+   "family": "kazoo",
+   "f0": 262.5,
+   "cent": 3361.8,
+   "dur": 0.45
+  },
+  {
+   "id": "kazoo_62",
+   "file": "instruments/sounds/kazoo_62.wav",
+   "family": "kazoo",
+   "f0": 294.0,
+   "cent": 3436.0,
+   "dur": 0.45
+  },
+  {
+   "id": "kazoo_65",
+   "file": "instruments/sounds/kazoo_65.wav",
+   "family": "kazoo",
+   "f0": 350.0,
+   "cent": 3543.3,
+   "dur": 0.45
+  },
+  {
+   "id": "kazoo_67",
+   "file": "instruments/sounds/kazoo_67.wav",
+   "family": "kazoo",
+   "f0": 393.8,
+   "cent": 3522.6,
+   "dur": 0.45
+  },
+  {
+   "id": "kazoo_69",
+   "file": "instruments/sounds/kazoo_69.wav",
+   "family": "kazoo",
+   "f0": 441.0,
+   "cent": 3559.5,
+   "dur": 0.45
+  },
+  {
+   "id": "kazoo_72",
+   "file": "instruments/sounds/kazoo_72.wav",
+   "family": "kazoo",
+   "f0": 525.0,
+   "cent": 3686.8,
+   "dur": 0.45
+  },
+  {
+   "id": "marimba_48",
+   "file": "instruments/sounds/marimba_48.wav",
+   "family": "marimba",
+   "f0": 131.2,
+   "cent": 177.5,
+   "dur": 0.5
+  },
+  {
+   "id": "marimba_52",
+   "file": "instruments/sounds/marimba_52.wav",
+   "family": "marimba",
+   "f0": 165.8,
+   "cent": 220.0,
+   "dur": 0.5
+  },
+  {
+   "id": "marimba_55",
+   "file": "instruments/sounds/marimba_55.wav",
+   "family": "marimba",
+   "f0": 196.9,
+   "cent": 259.2,
+   "dur": 0.5
+  },
+  {
+   "id": "marimba_60",
+   "file": "instruments/sounds/marimba_60.wav",
+   "family": "marimba",
+   "f0": 262.5,
+   "cent": 341.3,
+   "dur": 0.5
+  },
+  {
+   "id": "marimba_64",
+   "file": "instruments/sounds/marimba_64.wav",
+   "family": "marimba",
+   "f0": 329.1,
+   "cent": 426.2,
+   "dur": 0.5
+  },
+  {
+   "id": "marimba_67",
+   "file": "instruments/sounds/marimba_67.wav",
+   "family": "marimba",
+   "f0": 393.8,
+   "cent": 504.1,
+   "dur": 0.5
+  },
+  {
+   "id": "marimba_72",
+   "file": "instruments/sounds/marimba_72.wav",
+   "family": "marimba",
+   "f0": 525.0,
+   "cent": 667.4,
+   "dur": 0.5
+  },
+  {
+   "id": "marimba_76",
+   "file": "instruments/sounds/marimba_76.wav",
+   "family": "marimba",
+   "f0": 668.2,
+   "cent": 837.4,
+   "dur": 0.5
+  },
+  {
+   "id": "ocarina_67",
+   "file": "instruments/sounds/ocarina_67.wav",
+   "family": "ocarina",
+   "f0": 393.8,
+   "cent": 446.1,
+   "dur": 0.5
+  },
+  {
+   "id": "ocarina_69",
+   "file": "instruments/sounds/ocarina_69.wav",
+   "family": "ocarina",
+   "f0": 441.0,
+   "cent": 500.8,
+   "dur": 0.5
+  },
+  {
+   "id": "ocarina_72",
+   "file": "instruments/sounds/ocarina_72.wav",
+   "family": "ocarina",
+   "f0": 525.0,
+   "cent": 596.7,
+   "dur": 0.5
+  },
+  {
+   "id": "ocarina_74",
+   "file": "instruments/sounds/ocarina_74.wav",
+   "family": "ocarina",
+   "f0": 595.9,
+   "cent": 668.4,
+   "dur": 0.5
+  },
+  {
+   "id": "ocarina_76",
+   "file": "instruments/sounds/ocarina_76.wav",
+   "family": "ocarina",
+   "f0": 668.2,
+   "cent": 750.4,
+   "dur": 0.5
+  },
+  {
+   "id": "ocarina_79",
+   "file": "instruments/sounds/ocarina_79.wav",
+   "family": "ocarina",
+   "f0": 787.5,
+   "cent": 889.7,
+   "dur": 0.5
+  },
+  {
+   "id": "pluck_52",
+   "file": "instruments/sounds/pluck_52.wav",
+   "family": "pluck",
+   "f0": 167.0,
+   "cent": 881.3,
+   "dur": 0.6
+  },
+  {
+   "id": "pluck_55",
+   "file": "instruments/sounds/pluck_55.wav",
+   "family": "pluck",
+   "f0": 198.6,
+   "cent": 948.3,
+   "dur": 0.6
+  },
+  {
+   "id": "pluck_57",
+   "file": "instruments/sounds/pluck_57.wav",
+   "family": "pluck",
+   "f0": 222.7,
+   "cent": 785.4,
+   "dur": 0.6
+  },
+  {
+   "id": "pluck_60",
+   "file": "instruments/sounds/pluck_60.wav",
+   "family": "pluck",
+   "f0": 265.7,
+   "cent": 864.2,
+   "dur": 0.6
+  },
+  {
+   "id": "pluck_62",
+   "file": "instruments/sounds/pluck_62.wav",
+   "family": "pluck",
+   "f0": 298.0,
+   "cent": 890.2,
+   "dur": 0.6
+  },
+  {
+   "id": "pluck_64",
+   "file": "instruments/sounds/pluck_64.wav",
+   "family": "pluck",
+   "f0": 339.2,
+   "cent": 911.0,
+   "dur": 0.6
+  },
+  {
+   "id": "pluck_67",
+   "file": "instruments/sounds/pluck_67.wav",
+   "family": "pluck",
+   "f0": 400.9,
+   "cent": 646.3,
+   "dur": 0.6
+  },
+  {
+   "id": "pluck_69",
+   "file": "instruments/sounds/pluck_69.wav",
+   "family": "pluck",
+   "f0": 450.0,
+   "cent": 935.9,
+   "dur": 0.6
+  },
+  {
+   "id": "squeak_76",
+   "file": "instruments/sounds/squeak_76.wav",
+   "family": "squeak",
+   "f0": 918.8,
+   "cent": 1612.2,
+   "dur": 0.3
+  },
+  {
+   "id": "squeak_79",
+   "file": "instruments/sounds/squeak_79.wav",
+   "family": "squeak",
+   "f0": 1102.5,
+   "cent": 1917.5,
+   "dur": 0.3
+  },
+  {
+   "id": "squeak_81",
+   "file": "instruments/sounds/squeak_81.wav",
+   "family": "squeak",
+   "f0": 1225.0,
+   "cent": 2152.4,
+   "dur": 0.3
+  },
+  {
+   "id": "squeak_84",
+   "file": "instruments/sounds/squeak_84.wav",
+   "family": "squeak",
+   "f0": 1378.1,
+   "cent": 2559.9,
+   "dur": 0.3
+  },
+  {
+   "id": "squeak_86",
+   "file": "instruments/sounds/squeak_86.wav",
+   "family": "squeak",
+   "f0": 1378.1,
+   "cent": 2873.5,
+   "dur": 0.3
+  },
+  {
+   "id": "squeak_88",
+   "file": "instruments/sounds/squeak_88.wav",
+   "family": "squeak",
+   "f0": 1050.0,
+   "cent": 3225.5,
+   "dur": 0.3
+  },
+  {
+   "id": "squeak_91",
+   "file": "instruments/sounds/squeak_91.wav",
+   "family": "squeak",
+   "f0": 1102.5,
+   "cent": 3836.1,
+   "dur": 0.3
+  },
+  {
+   "id": "squeak_93",
+   "file": "instruments/sounds/squeak_93.wav",
+   "family": "squeak",
+   "f0": 1225.0,
+   "cent": 4305.9,
+   "dur": 0.3
+  },
+  {
+   "id": "triangle_100",
+   "file": "instruments/sounds/triangle_100.wav",
+   "family": "triangle",
+   "f0": 525.0,
+   "cent": 4612.3,
+   "dur": 0.7
+  },
+  {
+   "id": "triangle_103",
+   "file": "instruments/sounds/triangle_103.wav",
+   "family": "triangle",
+   "f0": 393.8,
+   "cent": 5124.6,
+   "dur": 0.7
+  },
+  {
+   "id": "triangle_96",
+   "file": "instruments/sounds/triangle_96.wav",
+   "family": "triangle",
+   "f0": 262.5,
+   "cent": 4367.0,
+   "dur": 0.7
+  },
+  {
+   "id": "triangle_98",
+   "file": "instruments/sounds/triangle_98.wav",
+   "family": "triangle",
+   "f0": 294.0,
+   "cent": 4413.2,
+   "dur": 0.7
+  },
+  {
+   "id": "whistle_72",
+   "file": "instruments/sounds/whistle_72.wav",
+   "family": "whistle",
+   "f0": 595.9,
+   "cent": 587.7,
+   "dur": 0.45
+  },
+  {
+   "id": "whistle_76",
+   "file": "instruments/sounds/whistle_76.wav",
+   "family": "whistle",
+   "f0": 760.3,
+   "cent": 739.8,
+   "dur": 0.45
+  },
+  {
+   "id": "whistle_79",
+   "file": "instruments/sounds/whistle_79.wav",
+   "family": "whistle",
+   "f0": 882.0,
+   "cent": 879.2,
+   "dur": 0.45
+  },
+  {
+   "id": "whistle_81",
+   "file": "instruments/sounds/whistle_81.wav",
+   "family": "whistle",
+   "f0": 1002.3,
+   "cent": 986.5,
+   "dur": 0.45
+  },
+  {
+   "id": "whistle_84",
+   "file": "instruments/sounds/whistle_84.wav",
+   "family": "whistle",
+   "f0": 1160.5,
+   "cent": 1172.7,
+   "dur": 0.45
+  },
+  {
+   "id": "whistle_86",
+   "file": "instruments/sounds/whistle_86.wav",
+   "family": "whistle",
+   "f0": 1297.1,
+   "cent": 1316.0,
+   "dur": 0.45
+  },
+  {
+   "id": "whistle_88",
+   "file": "instruments/sounds/whistle_88.wav",
+   "family": "whistle",
+   "f0": 1470.0,
+   "cent": 1476.8,
+   "dur": 0.45
+  },
+  {
+   "id": "whistle_91",
+   "file": "instruments/sounds/whistle_91.wav",
+   "family": "whistle",
+   "f0": 918.8,
+   "cent": 1755.6,
+   "dur": 0.45
+  },
+  {
+   "id": "woodblock_60",
+   "file": "instruments/sounds/woodblock_60.wav",
+   "family": "woodblock",
+   "f0": 286.4,
+   "cent": 431.9,
+   "dur": 0.3
+  },
+  {
+   "id": "woodblock_64",
+   "file": "instruments/sounds/woodblock_64.wav",
+   "family": "woodblock",
+   "f0": 361.5,
+   "cent": 531.5,
+   "dur": 0.3
+  },
+  {
+   "id": "woodblock_67",
+   "file": "instruments/sounds/woodblock_67.wav",
+   "family": "woodblock",
+   "f0": 424.0,
+   "cent": 621.3,
+   "dur": 0.3
+  },
+  {
+   "id": "woodblock_70",
+   "file": "instruments/sounds/woodblock_70.wav",
+   "family": "woodblock",
+   "f0": 156.4,
+   "cent": 729.2,
+   "dur": 0.3
+  },
+  {
+   "id": "woodblock_72",
+   "file": "instruments/sounds/woodblock_72.wav",
+   "family": "woodblock",
+   "f0": 175.0,
+   "cent": 812.1,
+   "dur": 0.3
+  },
+  {
+   "id": "woodblock_76",
+   "file": "instruments/sounds/woodblock_76.wav",
+   "family": "woodblock",
+   "f0": 220.5,
+   "cent": 1006.4,
+   "dur": 0.3
+  },
+  {
+   "id": "woodblock_79",
+   "file": "instruments/sounds/woodblock_79.wav",
+   "family": "woodblock",
+   "f0": 262.5,
+   "cent": 1186.7,
+   "dur": 0.3
+  },
+  {
+   "id": "woodblock_83",
+   "file": "instruments/sounds/woodblock_83.wav",
+   "family": "woodblock",
+   "f0": 329.1,
+   "cent": 1477.7,
+   "dur": 0.3
+  },
+  {
+   "id": "xylophone_72",
+   "file": "instruments/sounds/xylophone_72.wav",
+   "family": "xylophone",
+   "f0": 525.0,
+   "cent": 695.3,
+   "dur": 0.45
+  },
+  {
+   "id": "xylophone_74",
+   "file": "instruments/sounds/xylophone_74.wav",
+   "family": "xylophone",
+   "f0": 580.3,
+   "cent": 778.6,
+   "dur": 0.45
+  },
+  {
+   "id": "xylophone_76",
+   "file": "instruments/sounds/xylophone_76.wav",
+   "family": "xylophone",
+   "f0": 668.2,
+   "cent": 871.3,
+   "dur": 0.45
+  },
+  {
+   "id": "xylophone_79",
+   "file": "instruments/sounds/xylophone_79.wav",
+   "family": "xylophone",
+   "f0": 787.5,
+   "cent": 1033.1,
+   "dur": 0.45
+  },
+  {
+   "id": "xylophone_81",
+   "file": "instruments/sounds/xylophone_81.wav",
+   "family": "xylophone",
+   "f0": 882.0,
+   "cent": 1157.3,
+   "dur": 0.45
+  },
+  {
+   "id": "xylophone_84",
+   "file": "instruments/sounds/xylophone_84.wav",
+   "family": "xylophone",
+   "f0": 1050.0,
+   "cent": 1373.4,
+   "dur": 0.45
+  },
+  {
+   "id": "xylophone_88",
+   "file": "instruments/sounds/xylophone_88.wav",
+   "family": "xylophone",
+   "f0": 1297.1,
+   "cent": 1725.5,
+   "dur": 0.45
+  },
+  {
+   "id": "xylophone_91",
+   "file": "instruments/sounds/xylophone_91.wav",
+   "family": "xylophone",
+   "f0": 1575.0,
+   "cent": 2048.1,
+   "dur": 0.45
+  }
+ ],
+ "families": {
+  "bell": {
+   "icon": "instruments/icons/bell.svg",
+   "count": 8
+  },
+  "boing": {
+   "icon": "instruments/icons/boing.svg",
+   "count": 6
+  },
+  "bongo": {
+   "icon": "instruments/icons/bongo.svg",
+   "count": 6
+  },
+  "cowbell": {
+   "icon": "instruments/icons/cowbell.svg",
+   "count": 6
+  },
+  "horn": {
+   "icon": "instruments/icons/horn.svg",
+   "count": 8
+  },
+  "kazoo": {
+   "icon": "instruments/icons/kazoo.svg",
+   "count": 8
+  },
+  "marimba": {
+   "icon": "instruments/icons/marimba.svg",
+   "count": 8
+  },
+  "ocarina": {
+   "icon": "instruments/icons/ocarina.svg",
+   "count": 6
+  },
+  "pluck": {
+   "icon": "instruments/icons/pluck.svg",
+   "count": 8
+  },
+  "squeak": {
+   "icon": "instruments/icons/squeak.svg",
+   "count": 8
+  },
+  "triangle": {
+   "icon": "instruments/icons/triangle.svg",
+   "count": 4
+  },
+  "whistle": {
+   "icon": "instruments/icons/whistle.svg",
+   "count": 8
+  },
+  "woodblock": {
+   "icon": "instruments/icons/woodblock.svg",
+   "count": 8
+  },
+  "xylophone": {
+   "icon": "instruments/icons/xylophone.svg",
+   "count": 8
+  }
+ },
+ "anchors": {
+  "KeyW": {
+   "wav": 2,
+   "start": 0.1,
+   "dur": 0.42,
+   "f0": 774.2,
+   "cent": 3469.2,
+   "instrument": "kazoo_72",
+   "distance": 0.613
+  },
+  "KeyA": {
+   "wav": 2,
+   "start": 0.65,
+   "dur": 0.4,
+   "f0": 738.5,
+   "cent": 3178.9,
+   "instrument": "bell_79",
+   "distance": 0.556
+  },
+  "KeyS": {
+   "wav": 2,
+   "start": 1.2,
+   "dur": 0.4,
+   "f0": 872.7,
+   "cent": 5891.5,
+   "instrument": "squeak_93",
+   "distance": 0.761
+  },
+  "KeyD": {
+   "wav": 2,
+   "start": 1.75,
+   "dur": 0.42,
+   "f0": 979.6,
+   "cent": 5920.6,
+   "instrument": "squeak_91",
+   "distance": 0.546
+  },
+  "KeyT": {
+   "wav": 3,
+   "start": 0.05,
+   "dur": 0.5,
+   "f0": 813.6,
+   "cent": 2934.8,
+   "instrument": "bell_84",
+   "distance": 0.47
+  },
+  "KeyH": {
+   "wav": 3,
+   "start": 0.6,
+   "dur": 0.5,
+   "f0": 1263.2,
+   "cent": 3365.2,
+   "instrument": "bell_88",
+   "distance": 0.212
+  },
+  "KeyE": {
+   "wav": 1,
+   "start": 0.15,
+   "dur": 0.45,
+   "f0": 461.5,
+   "cent": 2505.0,
+   "instrument": "kazoo_69",
+   "distance": 0.37
+  },
+  "KeyI": {
+   "wav": 1,
+   "start": 0.65,
+   "dur": 0.45,
+   "f0": 231.9,
+   "cent": 2678.0,
+   "instrument": "kazoo_58",
+   "distance": 0.199
+  },
+  "KeyO": {
+   "wav": 1,
+   "start": 1.15,
+   "dur": 0.45,
+   "f0": 375.0,
+   "cent": 3397.7,
+   "instrument": "kazoo_67",
+   "distance": 0.102
+  },
+  "KeyU": {
+   "wav": 1,
+   "start": 1.5,
+   "dur": 0.45,
+   "f0": 1066.7,
+   "cent": 3116.0,
+   "instrument": "squeak_88",
+   "distance": 0.053
+  }
+ },
+ "keyFamily": {
+  "KeyU": "squeak",
+  "KeyO": "kazoo",
+  "KeyI": "kazoo",
+  "KeyH": "bell",
+  "KeyE": "kazoo",
+  "KeyT": "bell",
+  "KeyD": "squeak",
+  "KeyA": "bell",
+  "KeyW": "kazoo",
+  "KeyS": "squeak",
+  "KeyQ": "kazoo",
+  "KeyR": "bell",
+  "KeyY": "whistle",
+  "KeyP": "triangle",
+  "KeyF": "kazoo",
+  "KeyG": "xylophone",
+  "KeyJ": "horn",
+  "KeyK": "horn",
+  "KeyL": "kazoo",
+  "KeyZ": "kazoo",
+  "KeyX": "whistle",
+  "KeyC": "kazoo",
+  "KeyV": "squeak",
+  "KeyB": "kazoo",
+  "KeyN": "bell",
+  "KeyM": "horn"
+ },
+ "keyInstrument": {
+  "KeyU": "squeak_88",
+  "KeyO": "kazoo_67",
+  "KeyI": "kazoo_58",
+  "KeyH": "bell_88",
+  "KeyE": "kazoo_69",
+  "KeyT": "bell_84",
+  "KeyD": "squeak_91",
+  "KeyA": "bell_79",
+  "KeyW": "kazoo_72",
+  "KeyS": "squeak_93"
+ }
+}

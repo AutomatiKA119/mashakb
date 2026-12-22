@@ -1,0 +1,9 @@
+tools
+README.txt
+wrangler.jsonc
+.assetsignore
+worker
+.dev.vars
+.wrangler
+node_modules
+.git
